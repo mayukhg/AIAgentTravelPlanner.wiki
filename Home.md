@@ -1,16 +1,14 @@
-Welcome to the AIAgentTravelPlanner wiki!
-
 # Multi-Agent Assistant System Wiki
 
 Welcome to the comprehensive documentation for the Multi-Agent Assistant System - a sophisticated AI-powered assistant built with Flask, featuring coordinated specialized agents and advanced workflow orchestration.
 
-## Quick Start
+## 🚀 Quick Start
 
 - **[Installation Guide](Installation)** - Get up and running in minutes
 - **[API Documentation](API-Reference)** - Complete API reference
 - **[User Guide](User-Guide)** - How to use the assistant effectively
 
-## Documentation Sections
+## 📚 Documentation Sections
 
 ### Getting Started
 - **[Installation](Installation)** - Setup and configuration
@@ -18,7 +16,6 @@ Welcome to the comprehensive documentation for the Multi-Agent Assistant System 
 - **[User Guide](User-Guide)** - Your first steps with the system
 
 ### Architecture & Design
-- **[Architecture Diagram](AIAgentTravelPlanner_Architecture)** - Interaction between the various components
 - **[System Architecture](System-Architecture)** - High-level system design
 - **[Agent Framework](Agent-Framework)** - Multi-agent system overview
 - **[Database Schema](Database-Schema)** - Data models and relationships
@@ -33,7 +30,7 @@ Welcome to the comprehensive documentation for the Multi-Agent Assistant System 
 ### Security & Operations
 - **[Security Guidelines](Security-Guidelines)** - Security best practices
 
-## AI Agents Overview
+## 🤖 AI Agents Overview
 
 The system features four specialized AI agents:
 
@@ -44,7 +41,7 @@ The system features four specialized AI agents:
 | **Search Agent** | Information retrieval | Web search, current information, citations |
 | **Code Assistant** | Programming help | Code generation, debugging, explanations |
 
-## Technology Stack
+## 🔧 Technology Stack
 
 - **Backend**: Flask, Python 3.11+
 - **AI Models**: Claude 3.5 Sonnet v4 (Amazon Bedrock)
@@ -53,7 +50,15 @@ The system features four specialized AI agents:
 - **Frontend**: Bootstrap 5, vanilla JavaScript
 - **Architecture**: Multi-agent workflow orchestration
 
-## Key Features
+## 🛡️ Security Features
+
+- Input validation and sanitization
+- Command execution filtering
+- Session-based access control
+- Rate limiting and timeout controls
+- Secure environment variable management
+
+## 📊 Key Features
 
 - **Multi-Agent Coordination**: Intelligent task routing between specialized agents
 - **Real-Time Web Search**: Current information retrieval with source citations
@@ -61,6 +66,20 @@ The system features four specialized AI agents:
 - **Code Assistance**: Programming help with execution capabilities
 - **Persistent Sessions**: Conversation history and context maintenance
 - **Health Monitoring**: Comprehensive system health checks
+
+## 🤝 Contributing
+
+We welcome contributions! Please see our [Development Guide](Development-Guide) for information on:
+- Code style and standards
+- Testing requirements
+- Pull request process
+- Issue reporting
+
+## 📞 Support
+
+- **Documentation Issues**: Create an issue in the repository
+- **Feature Requests**: Use the GitHub issues template
+- **Bug Reports**: Include logs and reproduction steps
 
 ---
 
